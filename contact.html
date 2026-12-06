@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Blue Ryno Fencing</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <img src="images/logo.png" alt="Blue Ryno Fencing" class="logo" width="100" height="100">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="designs.html">Designs</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html#request-quote" class="active">Contact</a></li>
+            <li><a href="terms.html">Terms</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+        </button>
+    </nav>
+
+    <main>
+        <section class="contact-section">
+            <h1>Request a Free Quote</h1>
+<p>Tell us about your fence project. We’ll review the details before providing a price.</p>
+            
+
+<section class="quote-request" id="request-quote" aria-labelledby="quote-heading">
+<h2 id="quote-heading">Tell us about your project</h2>
+<p>No automatic prices or commitments. Your request helps us plan a consultation.</p>
+<form id="quote-request-form" data-quote-email="Bluerhinofence@icloud.com">
+<fieldset><legend>Your contact details</legend><div class="quote-grid">
+<label for="quote-name">Full name <span aria-hidden="true">*</span><input id="quote-name" name="name" autocomplete="name" required maxlength="100"></label>
+<label for="quote-phone">Phone number <span aria-hidden="true">*</span><input id="quote-phone" name="phone" type="tel" autocomplete="tel" required maxlength="30"></label>
+<label for="quote-email">Email address <span aria-hidden="true">*</span><input id="quote-email" name="email" type="email" autocomplete="email" required maxlength="150"></label>
+<label for="quote-address">Project address <span aria-hidden="true">*</span><textarea id="quote-address" name="address" autocomplete="street-address" required maxlength="500" rows="2"></textarea></label>
+</div></fieldset>
+<fieldset><legend>Fence details</legend><div class="quote-grid">
+<label for="quote-material">Preferred material<select id="quote-material" name="material"><option>Not sure — please advise</option><option>Wood</option><option>Vinyl</option><option>Iron / metal</option><option>Chain link</option><option>Composite</option><option>Other</option></select></label>
+<label for="quote-height">Fence height<select id="quote-height" name="height"><option>Not sure</option><option>4 feet</option><option>6 feet</option><option>8 feet</option><option>Other — see notes</option></select></label>
+<label for="quote-length">Approximate length (linear feet)<input id="quote-length" name="length" type="number" min="1" max="100000" step="1" placeholder="Leave blank if unknown"></label>
+<label for="quote-gates">Gates needed<input id="quote-gates" name="gates" type="number" min="0" max="100" step="1" value="0"></label>
+<label for="quote-removal">Remove an existing fence?<select id="quote-removal" name="removal"><option>Not sure</option><option>Yes</option><option>No</option></select></label>
+<label for="quote-timeline">Preferred timeline<select id="quote-timeline" name="timeline"><option>Flexible / exploring options</option><option>As soon as available</option><option>Within one month</option><option>Within three months</option><option>Other — see notes</option></select></label>
+</div><label for="quote-notes">Project notes<textarea id="quote-notes" name="notes" rows="4" maxlength="3000" placeholder="Gate sizes, repairs, access concerns, or anything else we should know."></textarea></label>
+<label for="quote-photos">Optional project photos<input id="quote-photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple aria-describedby="photo-help"></label><p id="photo-help" class="quote-help">Choose up to 5 JPG, PNG, or WebP images (5 MB each) to review here. Attach them manually to your email draft before sending.</p><div id="quote-photo-preview" class="quote-photo-preview"></div>
+</fieldset>
+<p class="quote-help">This form prepares a request for your email app. It does not send or save your details on this website. Fields marked * are required.</p>
+<div class="quote-actions"><button type="submit" id="quote-submit">Prepare Quote Request</button><button type="button" id="quote-download">Download Request</button></div>
+<p id="quote-status" role="status" aria-live="polite"></p><p id="quote-configuration" class="quote-help">Your email draft will be addressed to Bluerhinofence@icloud.com. Review it and attach photos before sending.</p>
+</form></section>
+
+            <!-- Company Information -->
+            <div class="company-info">
+                <div class="info-card">
+                    <h2>Blue Ryno Fencing</h2>
+                    <div class="info-group">
+                        <h3>Address</h3>
+                        <p></p> 
+                        <p>Cypress, TX 77433</p>
+                        <a href="https://maps.google.com" target="_blank" class="map-link">Get Directions</a>
+                    </div>
+                    
+                    <div class="info-group">
+                        <h3>Contact Details</h3>
+                        <p><strong style="font-size: larger;">Phone: <a href="tel:+12819140946">(281) 914-0946</a></strong></p>
+                        <p>Email: <a href="mailto:Bluerhinofence@icloud.com">Bluerhinofence@icloud.com</a></p>
+                    </div>
+                    
+                    <div class="info-group">
+                        <h3>Hours of Operation</h3>
+                        <ul class="hours-list">
+                            <li><span>Mon - Fri:</span> 8:00 AM - 6:00 PM</li>
+                            <li><span>Saturday:</span> 10:00 AM - 6:00 PM</li>
+                            <li><span>Sunday:</span> Closed</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-group">
+                        <h3>Service Area</h3>
+                        <p>Serving Houston / Harris County and surrounding areas within a 100-mile radius</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="process-guide">
+                <h2>Our Process</h2>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <h3>1. Schedule Your Quote</h3>
+                        <p>Call or text us at <a href="tel:+12819140946">(281) 914-0946</a> to schedule a free consultation and quote.</p>
+                    </div>
+                    
+                    <div class="process-step">
+                        <h3>2. Installation Planning</h3>
+                        <p>We'll work with you to schedule an installation date that fits your timeline.</p>
+                    </div>
+                    
+                    <div class="process-step">
+                        <h3>3. Project Initiation</h3>
+                        <p>A deposit of 50% is required to secure your installation date and begin material ordering.</p>
+                    </div>
+                    
+                    <div class="process-step">
+                        <h3>4. Final Inspection</h3>
+                        <p>Owner walk-through and inspection ensures everything meets our quality standards.</p>
+                    </div>
+                    
+                    <div class="process-step">
+                        <h3>5. Project Completion</h3>
+                        <p>Final payment is collected upon your satisfaction with the completed installation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Blue Ryno Fencing. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/quote-request.js"></script>
+</body>
+</html>
